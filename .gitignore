@@ -1,0 +1,17 @@
+# Sanal ortam
+venv/
+.venv/
+
+# Kaggle veri seti (çok büyük, Kaggle'dan indirilebilir)
+dataset/
+*.zip
+
+# Veri setinden üretilen büyük CSV (0_veri_hazirla.py ile yeniden üretilebilir)
+veri/veri.csv
+
+# Python önbelleği
+__pycache__/
+*.pyc
+
+# Editör ayarları
+.vscode/
